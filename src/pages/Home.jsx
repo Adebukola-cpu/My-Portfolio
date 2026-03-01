@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Home () {
 return (
@@ -13,14 +14,17 @@ return (
             </p>
 
             <div className="mt-8 flex gap-4">
-                <a href="#projects"
-                    className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg transition">
-                    View My Work
-                </a>
-                <a href="#contact"
-                    className="border border-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 transition">
-                    Contact Me
-                </a>
+            <Link
+                to="/project"
+                className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg transition">
+                View My Work
+            </Link>
+
+            <Link
+                to="/contact"
+                className="border border-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 transition">
+                Contact Me
+            </Link>
             </div>
         </section>
     

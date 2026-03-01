@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
 return (
@@ -7,10 +8,10 @@ return (
             <div className="flex justify-between items-center">
                 <div className="text-white font-bold text-xl">My Portfolio</div>
                 <div className="flex space-x-4">
-                    <a href="#home" className="text-white hover:text-sky-300 transition-colors">Home</a>
-                    <a href="#about" className="text-white hover:text-sky-300 transition-colors">About</a>
-                    <a href="#projects" className="text-white hover:text-sky-300 transition-colors">Projects</a>
-                    <a href="#contact" className="text-white hover:text-sky-300 transition-colors">Contact</a>
+                    <Link className="text-white hover:text-sky-300 transition-colors" to="/">Home</Link>
+                    <Link className="text-white hover:text-sky-300 transition-colors" to="/about">About</Link>
+                    <Link className="text-white hover:text-sky-300 transition-colors" to="/project">Projects</Link>
+                    <Link className="text-white hover:text-sky-300 transition-colors" to="/contact">Contact</Link>
                 </div>
             </div>
         </div>

@@ -1,17 +1,23 @@
 import React from 'react';
 
 const Contact = () => {
+    const handleEmailClick = () => {
+        window.location.href = "mailto:bukoloseni97@gmail.com?subject=Portfolio Inquiry&body=Hello Bukola";
+    };
     return (
-        <section id="contact" className="py-20 px-6 bg-gray-900">
+        <section id="contact" className="min-h-screen py-20 px-6 bg-gray-900">
             <div className="max-w-5xl mx-auto">
-                <h2 className="text-3xl font-bold mb-10 text-center">Contact Me</h2>
+                <h2 className="text-3xl font-bold mb-10 text-center text-white">Contact Me</h2>
                 <p className="text-gray-400 text-center mb-10">
                     I'm open to new opportunities and collaborations. Feel free to reach out to me via email or connect with me on LinkedIn.
                 </p>
                 <div className="flex justify-center gap-6">
-                    <a href="mailto:bukoloseni97@gmail.com" className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-300">
+                    <button
+                        onClick={handleEmailClick}
+                        className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-300">
                         Email Me
-                    </a>
+                    </button>
+                    
                     <a href="https://linkedin.com/in/bukola-oseni-428471306" target="_blank" rel="noopener noreferrer" className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-300">
                         LinkedIn
                     </a>
