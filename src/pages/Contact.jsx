@@ -1,9 +1,8 @@
 import React from 'react';
 
 const Contact = () => {
-    const handleEmailClick = () => {
-        window.location.href = "mailto:bukoloseni97@gmail.com?subject=Portfolio Inquiry&body=Hello Bukola";
-    };
+
+    
     return (
         <section id="contact" className="min-h-screen py-20 px-6 bg-gray-900">
             <div className="max-w-5xl mx-auto">
@@ -13,8 +12,14 @@ const Contact = () => {
                 </p>
                 <div className="flex justify-center gap-6">
                     <button
-                        onClick={handleEmailClick}
-                        className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-300">
+                        onClick={() =>
+                            window.open(
+                                "https://mail.google.com/mail/?view=cm&fs=1&to=bukoloseni97@gmail.com",
+                                "_blank"
+                            )
+                        }
+                        className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-300"
+                    >
                         Email Me
                     </button>
                     

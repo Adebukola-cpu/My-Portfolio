@@ -10,6 +10,7 @@ return (
                 <div className="flex space-x-4">
                     <Link className="text-white hover:text-sky-300 transition-colors" to="/">Home</Link>
                     <Link className="text-white hover:text-sky-300 transition-colors" to="/about">About</Link>
+                    <Link className="text-white hover:text-sky-300 transition-colors" to="/skills">Skills</Link>
                     <Link className="text-white hover:text-sky-300 transition-colors" to="/project">Projects</Link>
                     <Link className="text-white hover:text-sky-300 transition-colors" to="/contact">Contact</Link>
                 </div>
